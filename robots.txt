@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+# Служебные пути: админка (доступна владельцу по прямому адресу)
+# и технические маршруты Next.js без контента
+Disallow: /admin/
+Disallow: /404/
+Disallow: /_not-found/
 
 Sitemap: https://xn--72-6kc3bemgo1a.xn--p1ai/sitemap.xml
