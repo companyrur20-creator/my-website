@@ -18,7 +18,7 @@
     "title": "Рулонные шторы на заказ",
     "accent": "за 3 дня — с точностью до миллиметра",
     "subtitle": "День-ночь, блэкаут, кассетные и бамбуковые. Бесплатный замер с образцами тканей, пошив в своём цехе и аккуратный монтаж. Цена фиксируется в договоре.",
-    "image": "./images/hero-2.webp",
+    "image": "/images/hero-2.webp",
     "imageAlt": "Рулонные шторы день-ночь в светлой современной гостиной"
   },
   "categories": [
@@ -27,7 +27,7 @@
       "name": "День-ночь (зебра)",
       "short": "День-ночь",
       "description": "Ткани с чередующимися полосами разной плотности: сдвигаете слои — и регулируете свет от мягкого рассеянного до полного затемнения. Универсальное решение для гостиной и спальни.",
-      "image": "./images/zebra-2.webp",
+      "image": "/images/zebra-2.webp",
       "icon": "stripes"
     },
     {
@@ -35,7 +35,7 @@
       "name": "Блэкаут",
       "short": "Блэкаут",
       "description": "Плотные ткани со 100% затемнением: в комнате комфортная темнота даже днём. Идеальны для спален, детских и домашних кинотеатров, для окон, выходящих на солнечную сторону.",
-      "image": "./images/zebra-3.webp",
+      "image": "/images/zebra-3.webp",
       "icon": "moon"
     },
     {
@@ -43,7 +43,7 @@
       "name": "Кассетные (Uni, Mini)",
       "short": "Кассетные",
       "description": "Вал и ткань спрятаны в аккуратный алюминиевый короб. Монтируются вплотную к стеклу на створку ПВХ-окна без сверления профиля — окно свободно открывается.",
-      "image": "./images/office-5.webp",
+      "image": "/images/office-5.webp",
       "icon": "frame"
     },
     {
@@ -51,7 +51,7 @@
       "name": "Тканевые",
       "short": "Тканевые",
       "description": "Классические рулонные шторы из льна, сатина и скрин-тканей с разной светопроницаемостью. Большая палитра расцветок и фактур под любой интерьер.",
-      "image": "./images/fabrics-2.webp",
+      "image": "/images/fabrics-2.webp",
       "icon": "waves"
     },
     {
@@ -59,7 +59,7 @@
       "name": "Бамбуковые",
       "short": "Бамбук",
       "description": "Натуральные бамбуковые ламели создают уютное рассеянное освещение и уникальную фактуру. Экологичный материал, устойчивый к выгоранию и влаге.",
-      "image": "./images/bamboo-1.webp",
+      "image": "/images/bamboo-1.webp",
       "icon": "trees"
     },
     {
@@ -67,7 +67,7 @@
       "name": "Для кухни и кафе",
       "short": "Кухня",
       "description": "Влагостойкие ткани с антистатической и тефлоновой пропиткой: не впитывают запахи, легко очищаются. Отдельные решения для кафе, баров и ресторанов.",
-      "image": "./images/kitchen-3.webp",
+      "image": "/images/kitchen-3.webp",
       "icon": "chef"
     }
   ],
@@ -134,11 +134,11 @@
       "description": "Бестселлер каталога: двойная ткань с чередующимися плотными и прозрачными полосами. Сдвигая слои, вы плавно меняете освещение — от мягкого дневного света до почти полного затемнения. Ткань обработана антистатической пропиткой, не накапливает пыль и не выгорает на солнце. Отлично смотрится как самостоятельно, так и в паре с портьерами.",
       "priceFrom": 2490,
       "oldPriceFrom": 2990,
-      "image": "./images/zebra-2.webp",
+      "image": "/images/zebra-2.webp",
       "gallery": [
-        "./images/zebra-2.webp",
-        "./images/zebra-1.webp",
-        "./images/hero-2.webp"
+        "/images/zebra-2.webp",
+        "/images/zebra-1.webp",
+        "/images/hero-2.webp"
       ],
       "badge": "Хит",
       "popular": true,
@@ -200,11 +200,11 @@
       "tagline": "Выразительная зебра для современных интерьеров",
       "description": "Версия «день-ночь» с контрастной геометрией полос: плотные сегменты глубоко затемняют, прозрачные дают мягкий свет. Строгая графика полос эффектно смотрится в скандинавских и лофт-интерьерах. Вал закрыт декоративным коробом в цвет ткани, цепочка оснащена фиксатором от детей.",
       "priceFrom": 2890,
-      "image": "./images/zebra-1.webp",
+      "image": "/images/zebra-1.webp",
       "gallery": [
-        "./images/zebra-1.webp",
-        "./images/blackout-4.webp",
-        "./images/office-5.webp"
+        "/images/zebra-1.webp",
+        "/images/blackout-4.webp",
+        "/images/office-5.webp"
       ],
       "popular": true,
       "rating": 4.8,
@@ -265,11 +265,11 @@
       "tagline": "Усиленное затемнение и благородные фактуры",
       "description": "Премиальная линейка «день-ночь» из плотной ткани повышенного затемнения (до 85%). Фактура льняного полотна и глубокие приглушённые оттенки вписываются в дорогие интерьеры. Система с плавным ходом и магнитными держателями по нижней кромке не «гуляет» на открывающихся окнах.",
       "priceFrom": 3690,
-      "image": "./images/blackout-4.webp",
+      "image": "/images/blackout-4.webp",
       "gallery": [
-        "./images/blackout-4.webp",
-        "./images/zebra-2.webp",
-        "./images/hero-1.webp"
+        "/images/blackout-4.webp",
+        "/images/zebra-2.webp",
+        "/images/hero-1.webp"
       ],
       "badge": "Новинка",
       "rating": 4.9,
@@ -330,11 +330,11 @@
       "tagline": "100% затемнение для здорового сна",
       "description": "Плотная трёхслойная ткань полностью блокирует солнечный свет: в спальне комфортная темнота в любое время суток. Особенно актуальна для окон на восток, где солнце будит раньше будильника, и для семей с маленькими детьми. Ткань имеет сатиновую изнанку и приятную матовую лицевую сторону.",
       "priceFrom": 3290,
-      "image": "./images/zebra-3.webp",
+      "image": "/images/zebra-3.webp",
       "gallery": [
-        "./images/zebra-3.webp",
-        "./images/blackout-2.webp",
-        "./images/hero-2.webp"
+        "/images/zebra-3.webp",
+        "/images/blackout-2.webp",
+        "/images/hero-2.webp"
       ],
       "badge": "Хит",
       "popular": true,
@@ -396,11 +396,11 @@
       "tagline": "Управление с пульта, со смартфона и голосом",
       "description": "Топовая модель с бесшумным мотором Somfy-класса: поднимайте и опускайте штору с пульта, телефона или по расписанию — например, открывать утром вместе с будильником. Работает от сети или встроенного аккумулятора (до 6 месяцев без подзарядки). Идеальна для высоких и труднодоступных окон.",
       "priceFrom": 8900,
-      "image": "./images/blackout-2.webp",
+      "image": "/images/blackout-2.webp",
       "gallery": [
-        "./images/blackout-2.webp",
-        "./images/zebra-3.webp",
-        "./images/hero-4.webp"
+        "/images/blackout-2.webp",
+        "/images/zebra-3.webp",
+        "/images/hero-4.webp"
       ],
       "badge": "Новинка",
       "popular": true,
@@ -454,11 +454,11 @@
       "tagline": "Аккуратный короб и монтаж на створку ПВХ",
       "description": "Классическая кассетная система: вал с тканью спрятан в алюминиевый короб шириной 25 мм, направляющие по бокам держат полотно вплотную к стеклу. Штора не мешает ручкам окна и не провисает при проветривании. Монтируется без сверления профиля — на специальные кронштейны-клипсы.",
       "priceFrom": 2190,
-      "image": "./images/office-5.webp",
+      "image": "/images/office-5.webp",
       "gallery": [
-        "./images/office-5.webp",
-        "./images/office-2.webp",
-        "./images/office-3.webp"
+        "/images/office-5.webp",
+        "/images/office-2.webp",
+        "/images/office-3.webp"
       ],
       "badge": "Топ выбор",
       "popular": true,
@@ -520,11 +520,11 @@
       "tagline": "Компактная система для узких створок",
       "description": "Уменьшенная кассетная система для узких форточек, балконных дверей и окон с наклонным открыванием. Занимает минимум места, весит всего 400–600 г и не нагружает стеклопакет. Ставится на двухсторонний скотч 3M — снимается без следов, гарантия на крепление 3 года.",
       "priceFrom": 1890,
-      "image": "./images/office-2.webp",
+      "image": "/images/office-2.webp",
       "gallery": [
-        "./images/office-2.webp",
-        "./images/office-5.webp",
-        "./images/hero-3.webp"
+        "/images/office-2.webp",
+        "/images/office-5.webp",
+        "/images/hero-3.webp"
       ],
       "rating": 4.7,
       "reviews": 88,
@@ -580,11 +580,11 @@
       "tagline": "Решение для рабочих пространств",
       "description": "Износостойкая система для офисов и коммерческих помещений: усиленный цепочный механизм рассчитан на тысячи циклов в день, ткани скрин-класса убирают блики на мониторах, сохраняя естественный свет. Возможен единый цвет для всех окон и брендированная печать логотипа на ткани.",
       "priceFrom": 2490,
-      "image": "./images/office-3.webp",
+      "image": "/images/office-3.webp",
       "gallery": [
-        "./images/office-3.webp",
-        "./images/office-1.webp",
-        "./images/fabrics-2.webp"
+        "/images/office-3.webp",
+        "/images/office-1.webp",
+        "/images/fabrics-2.webp"
       ],
       "rating": 4.8,
       "reviews": 64,
@@ -640,11 +640,11 @@
       "tagline": "Свет проходит — блики и жара нет",
       "description": "Современная скрин-ткань из стеклоткани с ПВХ-покрытием задерживает до 95% солнечного тепла, сохраняя вид на улицу. Идеальна для гостиных с панорамными окнами и рабочих мест: глаза не устают, мебель и обои не выгорают. Одна из самых практичных штор для повседневной жизни.",
       "priceFrom": 2390,
-      "image": "./images/fabrics-2.webp",
+      "image": "/images/fabrics-2.webp",
       "gallery": [
-        "./images/fabrics-2.webp",
-        "./images/office-1.webp",
-        "./images/fabrics-3.webp"
+        "/images/fabrics-2.webp",
+        "/images/office-1.webp",
+        "/images/fabrics-3.webp"
       ],
       "badge": "Хит",
       "popular": true,
@@ -706,11 +706,11 @@
       "tagline": "Натуральная фактура для тёплого дома",
       "description": "Полотно с выраженной льняной фактурой создаёт спокойную, «дышащую» атмосферу — отлично сочетается с деревом, керамикой и природной палитрой. Ткань мягко рассеивает свет, не создавая резких теней. Обработана водоотталкивающей пропиткой — случайные брызги не оставляют пятен.",
       "priceFrom": 2690,
-      "image": "./images/fabrics-3.webp",
+      "image": "/images/fabrics-3.webp",
       "gallery": [
-        "./images/fabrics-3.webp",
-        "./images/fabrics-2.webp",
-        "./images/hero-1.webp"
+        "/images/fabrics-3.webp",
+        "/images/fabrics-2.webp",
+        "/images/hero-1.webp"
       ],
       "rating": 4.8,
       "reviews": 73,
@@ -770,11 +770,11 @@
       "tagline": "Гладкое благородное полотно",
       "description": "Плотный сатин с лёгким благородным блеском: днём мягко рассеивает свет, в сдвинутом виде создаёт уютный полумрак. Идеально дополняет классические интерьеры и шторные композиции с портьерами. Более 40 оттенков в палитре — от пыльно-розового до глубокого изумруда.",
       "priceFrom": 1990,
-      "image": "./images/office-1.webp",
+      "image": "/images/office-1.webp",
       "gallery": [
-        "./images/office-1.webp",
-        "./images/fabrics-3.webp",
-        "./images/hero-4.webp"
+        "/images/office-1.webp",
+        "/images/fabrics-3.webp",
+        "/images/hero-4.webp"
       ],
       "rating": 4.7,
       "reviews": 112,
@@ -834,11 +834,11 @@
       "tagline": "Фестонные защипы — как у портьер",
       "description": "Рулонная штора с декоративными защипами по нижней кромке: в опущенном виде образует мягкие фестоны, как у классических портьер. Совмещает аккуратность рулонной системы и нарядность ткани. Популярна для гостиных, столовых и спален в неоклассическом стиле.",
       "priceFrom": 2890,
-      "image": "./images/office-4.webp",
+      "image": "/images/office-4.webp",
       "gallery": [
-        "./images/office-4.webp",
-        "./images/fabrics-3.webp",
-        "./images/hero-2.webp"
+        "/images/office-4.webp",
+        "/images/fabrics-3.webp",
+        "/images/hero-2.webp"
       ],
       "badge": "Новинка",
       "rating": 4.8,
@@ -895,11 +895,11 @@
       "tagline": "Натуральная фактура и тёплый свет",
       "description": "Штора из натурального бамбука пропускает мягкий рассеянный свет и наполняет комнату природной фактурой. Каждое полотно уникально: оттенок и рисунок стеблей никогда не повторяются. Бамбук обработан от влаги и УФ — не боится солнца и не меняет цвет годами.",
       "priceFrom": 3490,
-      "image": "./images/bamboo-1.webp",
+      "image": "/images/bamboo-1.webp",
       "gallery": [
-        "./images/bamboo-1.webp",
-        "./images/bamboo-2.webp",
-        "./images/bamboo-3.webp"
+        "/images/bamboo-1.webp",
+        "/images/bamboo-2.webp",
+        "/images/bamboo-3.webp"
       ],
       "popular": true,
       "rating": 4.9,
@@ -952,11 +952,11 @@
       "tagline": "Природная эстетика для кухни и лоджии",
       "description": "Плотное бамбуковое плетение с двухсторонней влагозащитной пропиткой: штора легко переносит пар и перепады влажности на кухне, балконе и лоджии. Убирает резкий солнечный свет, оставляя уютный полумрак. Отлично сочетается с растениями, деревом и керамикой.",
       "priceFrom": 3990,
-      "image": "./images/bamboo-3.webp",
+      "image": "/images/bamboo-3.webp",
       "gallery": [
-        "./images/bamboo-3.webp",
-        "./images/kitchen-5.webp",
-        "./images/bamboo-4.webp"
+        "/images/bamboo-3.webp",
+        "/images/kitchen-5.webp",
+        "/images/bamboo-4.webp"
       ],
       "rating": 4.8,
       "reviews": 54,
@@ -1008,11 +1008,11 @@
       "tagline": "Тефлоновая пропитка — капли скатываются",
       "description": "Специальная ткань для кухонных окон: тефлоновая пропитка отталкивает воду и жир, антистатик не даёт пыли оседать, а любые пятна удаляются влажной губкой. Компактная штора не мешает открыванию фрамуги и не задевает мойку или плиту. Проверено на кухнях с газовой плитой.",
       "priceFrom": 1690,
-      "image": "./images/kitchen-3.webp",
+      "image": "/images/kitchen-3.webp",
       "gallery": [
-        "./images/kitchen-3.webp",
-        "./images/kitchen-1.webp",
-        "./images/bamboo-3.webp"
+        "/images/kitchen-3.webp",
+        "/images/kitchen-1.webp",
+        "/images/bamboo-3.webp"
       ],
       "badge": "Топ выбор",
       "popular": true,
@@ -1074,11 +1074,11 @@
       "tagline": "Для кафе, баров и больших витрин",
       "description": "Профессиональная система для заведений HoReCa: усиленный вал до 3,5 метров, ткань с сертифицированной огнезащитой (класс B1) и высокая износостойкость. Управление цепочкой или приводом, опция — групповое управление всеми шторами зала с одного пульта. Изготавливаем партии любого объёма.",
       "priceFrom": 2990,
-      "image": "./images/kitchen-4.webp",
+      "image": "/images/kitchen-4.webp",
       "gallery": [
-        "./images/kitchen-4.webp",
-        "./images/office-1.webp",
-        "./images/hero-1.webp"
+        "/images/kitchen-4.webp",
+        "/images/office-1.webp",
+        "/images/hero-1.webp"
       ],
       "rating": 4.9,
       "reviews": 22,
